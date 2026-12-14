@@ -191,15 +191,15 @@ export function AnalyticsPage() {
   const categoryTotal = categories.reduce((sum, entry) => sum + entry.count, 0)
 
   return (
-    <div className="mx-auto flex w-full max-w-7xl flex-col gap-6 px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
-      <header className="flex flex-col gap-3">
-        <p className="text-[10px] font-bold tracking-[0.2em] text-muted uppercase">
+    <div className="page-shell max-w-7xl">
+      <header className="page-header">
+        <p className="page-eyebrow">
           {t('analytics.eyebrow')}
         </p>
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div className="min-w-0">
-            <h1 className="text-2xl font-black tracking-tight sm:text-3xl">{t('analytics.title')}</h1>
-            <p className="mt-1 max-w-2xl text-sm text-muted">{t('analytics.subtitle')}</p>
+            <h1 className="page-title">{t('analytics.title')}</h1>
+            <p className="page-lead">{t('analytics.subtitle')}</p>
           </div>
           <div className="flex flex-wrap items-center gap-1.5">
             <Badge tone="primary" withDot>
@@ -208,7 +208,7 @@ export function AnalyticsPage() {
             <Badge tone="neutral">{t('common.demo')}</Badge>
           </div>
         </div>
-        <p className="rounded-xl border border-border-subtle bg-surface/60 px-3 py-2 text-[11px] text-muted">
+        <p className="page-note">
           {t('analytics.demoNote')}
         </p>
       </header>
@@ -407,7 +407,7 @@ export function AnalyticsPage() {
         </div>
       </section>
 
-      <p className="rounded-xl border border-border-subtle bg-surface/60 px-3 py-2 text-[10px] text-muted">
+      <p className="page-note">
         {t('analytics.localNote')} <Link to="/settings" className="font-bold text-primary hover:underline">{t('nav.settings')}</Link>
       </p>
     </div>

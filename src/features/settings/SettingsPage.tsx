@@ -271,15 +271,15 @@ export function SettingsPage() {
   }
 
   return (
-    <div className="mx-auto flex w-full max-w-5xl flex-col gap-6 px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
-      <header className="flex flex-col gap-3">
-        <p className="text-[10px] font-bold tracking-[0.2em] text-muted uppercase">
+    <div className="page-shell max-w-5xl">
+      <header className="page-header">
+        <p className="page-eyebrow">
           {t('settings.eyebrow')}
         </p>
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div className="min-w-0">
-            <h1 className="text-2xl font-black tracking-tight sm:text-3xl">{t('settings.title')}</h1>
-            <p className="mt-1 max-w-2xl text-sm text-muted">{t('settings.subtitle')}</p>
+            <h1 className="page-title">{t('settings.title')}</h1>
+            <p className="page-lead">{t('settings.subtitle')}</p>
           </div>
           <Badge tone="primary" withDot>
             {t('common.localOnly')}

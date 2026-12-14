@@ -10,8 +10,8 @@ export function Card({ className, interactive = false, ...props }: CardProps) {
   return (
     <div
       className={cn(
-        'rounded-card border border-border-subtle bg-surface p-6 shadow-card',
-        interactive && 'motion-lift-lg hover:shadow-card-hover',
+        'glass-card card-pad',
+        interactive && 'glass-card-hover',
         className,
       )}
       {...props}

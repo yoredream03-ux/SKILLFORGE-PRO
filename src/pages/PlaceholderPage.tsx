@@ -25,19 +25,20 @@ export function PlaceholderPage({ titleKey, bodyKey, icon }: PlaceholderPageProp
   useSEO({ title: `${t(titleKey)} — SkillForge OS`, description: t(bodyKey) })
 
   return (
-    <div className="mx-auto flex w-full max-w-4xl flex-col gap-6 px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
-      <div className="flex flex-wrap items-center gap-2">
-        <Badge tone="primary">{t('placeholder.badge')}</Badge>
-        <Badge tone="neutral" withDot>
-          {t('common.demo')}
-        </Badge>
-        <Badge tone="neutral">{t('common.localOnly')}</Badge>
-      </div>
-
-      <div className="flex flex-col gap-3">
-        <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">{t(titleKey)}</h1>
-        <p className="max-w-2xl text-base text-muted">{t(bodyKey)}</p>
-      </div>
+    <div className="page-shell max-w-4xl">
+      <header className="page-header">
+        <div className="page-badges">
+          <Badge tone="primary">{t('placeholder.badge')}</Badge>
+          <Badge tone="neutral" withDot>
+            {t('common.demo')}
+          </Badge>
+          <Badge tone="neutral">{t('common.localOnly')}</Badge>
+        </div>
+        <div>
+          <h1 className="page-title">{t(titleKey)}</h1>
+          <p className="page-lead">{t(bodyKey)}</p>
+        </div>
+      </header>
 
       <Card className="flex flex-col gap-5">
         <EmptyState icon={icon} title={t('placeholder.roadmap')} description={t('placeholder.note')} />

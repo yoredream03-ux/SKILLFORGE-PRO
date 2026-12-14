@@ -1,14 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SkillForge OS logo">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#6366f1" />
-      <stop offset="1" stop-color="#22d3ee" />
+    <linearGradient id="ember" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8a64f" />
+      <stop offset="1" stop-color="#941903" />
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="16" fill="url(#g)" />
+  <rect width="64" height="64" rx="14" fill="url(#ember)" />
   <path
-    d="M32 12l5.2 14.8L52 32l-14.8 5.2L32 52l-5.2-14.8L12 32l14.8-5.2z"
-    fill="#ffffff"
+    d="M32 12 L35.68 28.32 L52 32 L35.68 35.68 L32 52 L28.32 35.68 L12 32 L28.32 28.32 Z"
+    fill="#f7f4f0"
   />
-  <circle cx="32" cy="32" r="4.5" fill="#6366f1" />
 </svg>

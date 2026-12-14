@@ -74,17 +74,17 @@ export function Sidebar({
     <aside
       data-collapsed={collapsed}
       className={cn(
-        'flex h-full flex-col border-border-subtle bg-surface/95',
+        'flex flex-col',
         mobile
-          ? 'w-72 border-e'
-          : 'fixed inset-y-0 start-0 z-40 hidden border-e transition-[width] duration-300 lg:flex',
+          ? 'glass-panel h-full w-72 rounded-e-[1.6rem] border-s-0'
+          : 'glass-panel fixed inset-y-3 start-3 z-40 hidden rounded-[1.6rem] transition-[width] duration-300 lg:flex',
         !mobile && (collapsed ? 'lg:w-20' : 'lg:w-72'),
       )}
     >
       <div
         className={cn(
-          'flex h-16 shrink-0 items-center gap-2 border-b border-border-subtle px-3',
-          collapsed && !mobile && 'justify-center px-2',
+          'flex shrink-0 items-center gap-2 border-b border-[color:var(--glass-border)] px-3',
+          collapsed && !mobile ? 'h-auto flex-col justify-center py-3' : 'h-16',
         )}
       >
         <Brand collapsed={collapsed && !mobile} onNavigate={onNavigate} />
@@ -99,7 +99,7 @@ export function Sidebar({
             <X className="size-4" aria-hidden="true" />
           </button>
         ) : (
-          <Tooltip content={toggleLabel} className="ms-auto">
+          <Tooltip content={toggleLabel} className={collapsed && !mobile ? undefined : 'ms-auto'}>
             <button
               type="button"
               onClick={onToggleCollapsed}
@@ -117,11 +117,11 @@ export function Sidebar({
         )}
       </div>
 
-      <div ref={navRef} className="sidebar-scroll relative flex-1 overflow-y-auto px-2 py-2">
+      <div ref={navRef} className="sidebar-scroll relative flex-1 overflow-y-auto px-2.5 py-3">
         {indicator ? (
           <span
             aria-hidden="true"
-            className="pointer-events-none absolute inset-x-2 z-0 rounded-xl border border-border-subtle bg-surface-muted shadow-card transition-[top,height] duration-300 ease-out"
+            className="nav-indicator pointer-events-none absolute inset-x-2.5 z-0 rounded-xl transition-[top,height] duration-300 ease-out"
             style={{ top: indicator.top, height: indicator.height }}
           />
         ) : null}

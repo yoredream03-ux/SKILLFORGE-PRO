@@ -41,14 +41,14 @@ export function Topbar({ onOpenMobile }: TopbarProps) {
   }, [])
 
   const iconButton =
-    'grid size-9 shrink-0 place-items-center rounded-full border border-border-subtle bg-surface text-foreground transition-colors hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:size-10'
+    'grid size-9 shrink-0 place-items-center rounded-full border border-[color:var(--glass-border)] bg-surface/60 text-foreground backdrop-blur-sm transition-colors hover:border-primary/40 hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:size-10'
 
   return (
     <header
       data-scrolled={scrolled ? 'true' : 'false'}
-      className="topbar sticky top-0 z-30 border-b border-border-subtle"
+      className="topbar sticky top-0 z-30 px-3 pt-3 sm:px-5 lg:px-6"
     >
-      <div className="flex h-16 items-center gap-1.5 px-3 sm:gap-3 sm:px-6">
+      <div className="topbar-inner flex h-14 items-center gap-1.5 rounded-2xl px-2 sm:gap-3 sm:px-3">
         <button
           type="button"
           onClick={onOpenMobile}
@@ -86,7 +86,7 @@ export function Topbar({ onOpenMobile }: TopbarProps) {
             <>
               <span
                 aria-hidden="true"
-                className="grid size-7 place-items-center rounded-full bg-primary/15 text-xs font-bold text-primary"
+                className="grid size-7 place-items-center rounded-full bg-primary/15 text-xs font-bold text-primary ring-1 ring-primary/30"
               >
                 H
               </span>

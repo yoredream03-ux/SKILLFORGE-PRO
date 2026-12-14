@@ -90,7 +90,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
             <div
               key={toast.id}
               role="status"
-              className="pointer-events-auto flex animate-fade-up items-start gap-3 rounded-xl border border-border-subtle bg-surface-raised p-3.5 shadow-card-hover"
+              className="glass-card pointer-events-auto flex animate-fade-up items-start gap-3 p-3.5 shadow-card-hover"
             >
               <Icon className={cn('mt-0.5 size-5 shrink-0', toneClass[toast.tone ?? 'info'])} aria-hidden="true" />
               <div className="min-w-0 flex-1">

@@ -9,24 +9,25 @@
    Semantic design tokens (light)
    ------------------------------------------------------------------ */
 :root {
-  --background: oklch(0.99 0.004 265);
+  --background: oklch(0.985 0.004 80);
   --surface: oklch(1 0 0);
-  --surface-muted: oklch(0.972 0.006 265);
-  --border: oklch(0.915 0.008 265);
-  --foreground: oklch(0.22 0.02 265);
-  --muted-foreground: oklch(0.5 0.02 265);
-  --primary: oklch(0.55 0.2 275);
-  --primary-hover: oklch(0.5 0.2 275);
+  --surface-muted: oklch(0.962 0.007 80);
+  --border: oklch(0.9 0.012 80);
+  --foreground: oklch(0.2 0.02 285);
+  --muted-foreground: oklch(0.48 0.02 285);
+  --primary: oklch(0.46 0.13 50);
+  --primary-hover: oklch(0.41 0.13 50);
   --primary-foreground: oklch(0.99 0 0);
-  --accent: oklch(0.72 0.12 195);
-  --ring: oklch(0.6 0.19 275);
+  --ember-deep: oklch(0.43 0.16 32);
+  --accent: oklch(0.55 0.12 195);
+  --ring: oklch(0.55 0.15 55);
   --success: oklch(0.52 0.14 155);
   --danger: oklch(0.56 0.19 25);
   --danger-foreground: oklch(0.99 0 0);
-  --secondary: oklch(0.55 0.19 305);
+  --secondary: oklch(0.48 0.18 300);
   --secondary-foreground: oklch(0.99 0 0);
-  --warning: oklch(0.62 0.14 75);
-  --surface-raised: oklch(0.995 0.002 265);
+  --warning: oklch(0.6 0.14 75);
+  --surface-raised: oklch(0.985 0.004 80);
   --text: var(--foreground);
   --category-prompt: oklch(0.5 0.18 265);
   --category-finetuning: oklch(0.5 0.19 305);
@@ -52,31 +53,33 @@
   --identity-amber: oklch(0.52 0.14 70);
   --identity-rose: oklch(0.52 0.17 350);
   --glass-bg: oklch(1 0 0 / 0.72);
-  --glass-border: oklch(0.2 0.02 265 / 0.08);
-  --elevation-card: 0 1px 2px oklch(0.2 0.02 265 / 6%), 0 8px 24px -12px oklch(0.2 0.02 265 / 18%);
-  --elevation-card-hover: 0 2px 4px oklch(0.2 0.02 265 / 8%), 0 18px 40px -16px oklch(0.2 0.02 265 / 28%);
+  --glass-border: oklch(0.2 0.02 285 / 0.08);
+  --glass-highlight: oklch(0.46 0.1 60 / 0.22);
+  --elevation-card: 0 1px 2px oklch(0.2 0.02 285 / 6%), 0 8px 24px -12px oklch(0.2 0.02 285 / 18%);
+  --elevation-card-hover: 0 2px 4px oklch(0.2 0.02 285 / 8%), 0 18px 40px -16px oklch(0.2 0.02 285 / 28%);
   color-scheme: light;
 }
 
 .dark {
-  --background: oklch(0.17 0.015 265);
-  --surface: oklch(0.21 0.018 265);
-  --surface-muted: oklch(0.25 0.02 265);
-  --border: oklch(0.3 0.02 265);
-  --foreground: oklch(0.96 0.005 265);
-  --muted-foreground: oklch(0.73 0.015 265);
-  --primary: oklch(0.7 0.16 278);
-  --primary-hover: oklch(0.77 0.14 278);
-  --primary-foreground: oklch(0.17 0.02 275);
-  --accent: oklch(0.78 0.11 195);
-  --ring: oklch(0.72 0.16 278);
-  --success: oklch(0.72 0.15 155);
-  --danger: oklch(0.68 0.17 25);
+  --background: oklch(0.145 0.014 285);
+  --surface: oklch(0.19 0.016 285);
+  --surface-muted: oklch(0.235 0.018 285);
+  --border: oklch(0.3 0.02 285);
+  --foreground: oklch(0.97 0.005 80);
+  --muted-foreground: oklch(0.76 0.016 285);
+  --primary: oklch(0.79 0.14 65);
+  --primary-hover: oklch(0.85 0.13 68);
+  --primary-foreground: oklch(0.18 0.03 55);
+  --ember-deep: oklch(0.63 0.17 32);
+  --accent: oklch(0.83 0.11 195);
+  --ring: oklch(0.82 0.14 65);
+  --success: oklch(0.79 0.15 158);
+  --danger: oklch(0.71 0.17 25);
   --danger-foreground: oklch(0.17 0.02 25);
-  --secondary: oklch(0.72 0.16 305);
+  --secondary: oklch(0.74 0.16 300);
   --secondary-foreground: oklch(0.16 0.02 300);
-  --warning: oklch(0.8 0.15 80);
-  --surface-raised: oklch(0.24 0.02 265);
+  --warning: oklch(0.87 0.15 85);
+  --surface-raised: oklch(0.225 0.018 285);
   --text: var(--foreground);
   --category-prompt: oklch(0.74 0.16 265);
   --category-finetuning: oklch(0.74 0.17 305);
@@ -100,8 +103,9 @@
   --identity-teal: oklch(0.74 0.1 185);
   --identity-amber: oklch(0.8 0.13 70);
   --identity-rose: oklch(0.74 0.14 350);
-  --glass-bg: oklch(0.21 0.02 265 / 0.55);
-  --glass-border: oklch(0.9 0.01 265 / 0.08);
+  --glass-bg: oklch(0.21 0.018 285 / 0.62);
+  --glass-border: oklch(0.95 0.02 80 / 0.09);
+  --glass-highlight: oklch(1 0 0 / 0.1);
   --elevation-card: 0 1px 2px oklch(0 0 0 / 30%), 0 12px 32px -16px oklch(0 0 0 / 55%);
   --elevation-card-hover: 0 2px 4px oklch(0 0 0 / 35%), 0 22px 48px -20px oklch(0 0 0 / 65%);
   color-scheme: dark;
@@ -157,7 +161,7 @@
     'Inter var', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Arabic',
     'Noto Kufi Arabic', 'Helvetica Neue', Arial, sans-serif;
 
-  --radius-card: 1rem;
+  --radius-card: 1.25rem;
   --radius-pill: 999px;
 
   --shadow-card: var(--elevation-card);
@@ -270,6 +274,14 @@
     letter-spacing: -0.015em;
   }
 
+  /* Arabic script does not take Latin negative tracking. */
+  [dir='rtl'] h1,
+  [dir='rtl'] h2,
+  [dir='rtl'] h3,
+  [dir='rtl'] h4 {
+    letter-spacing: normal;
+  }
+
   p {
     text-wrap: pretty;
   }
@@ -298,6 +310,7 @@
     .motion-lift-lg:hover,
     .motion-lift:active,
     .motion-lift-lg:active,
+    .glass-card-hover:hover,
     .group:hover .motion-pop,
     .motion-pop:hover,
     .group:hover .motion-tilt,
@@ -327,6 +340,7 @@
   html[data-reduce-motion='true'] .motion-lift-lg:hover,
   html[data-reduce-motion='true'] .motion-lift:active,
   html[data-reduce-motion='true'] .motion-lift-lg:active,
+  html[data-reduce-motion='true'] .glass-card-hover:hover,
   html[data-reduce-motion='true'] .group:hover .motion-pop,
   html[data-reduce-motion='true'] .motion-pop:hover,
   html[data-reduce-motion='true'] .group:hover .motion-tilt,
@@ -343,6 +357,164 @@
    Layout + shared utilities
    ------------------------------------------------------------------ */
 @layer components {
+  /* ------------------------------------------------------------------
+     Page frame: every routed page uses the same rhythm and max width.
+     ------------------------------------------------------------------ */
+  .page-shell {
+    display: flex;
+    width: 100%;
+    margin-inline: auto;
+    flex-direction: column;
+    gap: 1.75rem;
+    padding: 1.35rem 1rem 3.5rem;
+  }
+
+  @media (min-width: 640px) {
+    .page-shell {
+      padding: 1.9rem 1.5rem 4rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .page-shell {
+      padding: 2.25rem 2rem 5rem;
+    }
+  }
+
+  .page-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .page-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--primary);
+  }
+
+  .page-eyebrow::before {
+    content: '';
+    width: 1.75rem;
+    height: 1px;
+    flex-shrink: 0;
+    background: linear-gradient(90deg, var(--primary), transparent);
+  }
+
+  [dir='rtl'] .page-eyebrow {
+    letter-spacing: normal;
+  }
+
+  .page-title {
+    font-size: clamp(1.6rem, 1.25rem + 1.5vw, 2.35rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+  }
+
+  .page-lead {
+    margin-top: 0.45rem;
+    max-width: 44rem;
+    font-size: 0.9rem;
+    line-height: 1.65;
+    color: var(--muted-foreground);
+  }
+
+  .page-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .page-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.55rem;
+    border-radius: 0.9rem;
+    border: 1px solid var(--glass-border);
+    background: color-mix(in oklab, var(--surface) 55%, transparent);
+    padding: 0.55rem 0.8rem;
+    font-size: 0.7rem;
+    line-height: 1.5;
+    color: var(--muted-foreground);
+  }
+
+  /* ------------------------------------------------------------------
+     Glass surfaces
+     ------------------------------------------------------------------ */
+  .glass-card {
+    position: relative;
+    border-radius: var(--radius-card);
+    border: 1px solid var(--glass-border);
+    background:
+      linear-gradient(
+        155deg,
+        color-mix(in oklab, var(--surface) 94%, transparent),
+        color-mix(in oklab, var(--surface) 76%, transparent)
+      );
+    box-shadow: var(--elevation-card);
+    backdrop-filter: blur(16px) saturate(130%);
+    -webkit-backdrop-filter: blur(16px) saturate(130%);
+  }
+
+  /* One-pixel warm sheen along the top edge of every glass card. */
+  .glass-card::after {
+    content: '';
+    position: absolute;
+    inset: 0 14% auto 14%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--glass-highlight), transparent);
+    pointer-events: none;
+  }
+
+  .glass-card-hover {
+    transition:
+      transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.3s ease,
+      border-color 0.3s ease;
+  }
+
+  .glass-card-hover:hover {
+    transform: translateY(-3px);
+    border-color: color-mix(in oklab, var(--primary) 38%, var(--glass-border));
+    box-shadow:
+      var(--elevation-card-hover),
+      0 0 34px -18px color-mix(in oklab, var(--primary) 70%, transparent);
+  }
+
+  /* Card's default padding lives in the components layer so callers can
+     override it with a `p-*` utility; utilities always win over this. */
+  .card-pad {
+    padding: 1.5rem;
+  }
+
+  .btn-ember {
+    border: 1px solid color-mix(in oklab, var(--primary) 55%, transparent);
+    background-image: linear-gradient(135deg, var(--primary) 0%, var(--ember-deep) 100%);
+    color: var(--primary-foreground);
+    box-shadow:
+      inset 0 1px 0 oklch(1 0 0 / 0.2),
+      0 10px 26px -14px color-mix(in oklab, var(--primary) 75%, transparent);
+  }
+
+  .brand-mark {
+    background-image: linear-gradient(135deg, var(--primary) 0%, var(--ember-deep) 100%);
+    color: var(--primary-foreground);
+    box-shadow:
+      inset 0 1px 0 oklch(1 0 0 / 0.25),
+      0 10px 24px -10px color-mix(in oklab, var(--primary) 80%, transparent);
+  }
+
+  .btn-ember:hover {
+    filter: brightness(1.07);
+  }
+
   .container-page {
     width: 100%;
     max-width: 76rem;
@@ -387,26 +559,55 @@
   .glass-panel {
     background-color: var(--glass-bg);
     border: 1px solid var(--glass-border);
-    backdrop-filter: blur(18px) saturate(140%);
-    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    backdrop-filter: blur(22px) saturate(140%);
+    -webkit-backdrop-filter: blur(22px) saturate(140%);
+    box-shadow: var(--elevation-card);
   }
 
-  /* Sticky header: blur "drops in" once the page scrolls. */
+  /* Sticky header wrapper stays transparent; the floating bar is glass. */
   .topbar {
-    background-color: color-mix(in oklab, var(--background) 74%, transparent);
-    backdrop-filter: blur(10px) saturate(130%);
-    -webkit-backdrop-filter: blur(10px) saturate(130%);
+    transition: padding 0.3s ease;
+  }
+
+  .topbar-inner {
+    background-color: color-mix(in oklab, var(--glass-bg) 88%, transparent);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(14px) saturate(130%);
+    -webkit-backdrop-filter: blur(14px) saturate(130%);
+    box-shadow: 0 10px 30px -26px oklch(0 0 0 / 70%);
     transition:
       background-color 0.3s ease,
       box-shadow 0.3s ease,
       backdrop-filter 0.3s ease;
   }
 
-  .topbar[data-scrolled='true'] {
+  .topbar[data-scrolled='true'] .topbar-inner {
     background-color: var(--glass-bg);
-    backdrop-filter: blur(18px) saturate(140%);
-    -webkit-backdrop-filter: blur(18px) saturate(140%);
-    box-shadow: 0 14px 32px -30px oklch(0 0 0 / 65%);
+    backdrop-filter: blur(22px) saturate(145%);
+    -webkit-backdrop-filter: blur(22px) saturate(145%);
+    box-shadow: 0 18px 40px -28px oklch(0 0 0 / 75%);
+  }
+
+  .nav-indicator {
+    overflow: hidden;
+    background:
+      linear-gradient(
+        100deg,
+        color-mix(in oklab, var(--primary) 18%, transparent),
+        color-mix(in oklab, var(--secondary) 10%, transparent)
+      );
+    border: 1px solid color-mix(in oklab, var(--primary) 28%, transparent);
+    box-shadow: 0 0 30px -14px color-mix(in oklab, var(--primary) 80%, transparent);
+  }
+
+  .nav-indicator::before {
+    content: '';
+    position: absolute;
+    inset-block: 26%;
+    inset-inline-start: 0;
+    width: 2px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, var(--primary), var(--secondary));
   }
 
   /* Pointer-following ambient glow (fine pointers only). */
@@ -529,13 +730,15 @@
   }
 
   .glass-panel,
-  .topbar {
+  .glass-card,
+  .topbar-inner {
     background-color: var(--surface);
+    background-image: none;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
   }
 
-  .topbar[data-scrolled='true'] {
+  .topbar[data-scrolled='true'] .topbar-inner {
     box-shadow: none;
   }
 

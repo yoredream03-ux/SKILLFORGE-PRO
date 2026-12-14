@@ -1,0 +1,330 @@
+{
+  "agent": "skillforge-qa-agent",
+  "version": 1,
+  "startedAt": "2026-12-14T14:31:53.029Z",
+  "browser": {
+    "available": false,
+    "engine": null,
+    "evidence": [
+      {
+        "binary": "chromium",
+        "found": false
+      },
+      {
+        "binary": "chromium-browser",
+        "found": false
+      },
+      {
+        "binary": "google-chrome",
+        "found": false
+      },
+      {
+        "binary": "chrome",
+        "found": false
+      },
+      {
+        "binary": "firefox",
+        "found": false
+      },
+      {
+        "binary": "webkit2png",
+        "found": false
+      },
+      {
+        "package": "playwright",
+        "installed": false
+      },
+      {
+        "package": "playwright-core",
+        "installed": false
+      },
+      {
+        "package": "puppeteer",
+        "installed": false
+      },
+      {
+        "package": "puppeteer-core",
+        "installed": false
+      },
+      {
+        "note": "Termux/Android: Playwright browsers are glibc builds and cannot execute on bionic; no adb device or Termux chromium package is present."
+      }
+    ]
+  },
+  "inventory": {
+    "routePaths": [
+      "/",
+      "marketplace",
+      "my-skills",
+      "builder",
+      "community",
+      "community/:profileId",
+      "analytics",
+      "copy",
+      "settings",
+      "profile",
+      "notifications",
+      "help",
+      "dashboard",
+      "*"
+    ],
+    "routeCount": 13,
+    "hasIndexRoute": true,
+    "hasCatchAll": true,
+    "navHrefs": [
+      "/",
+      "/marketplace",
+      "/my-skills",
+      "/builder",
+      "/community",
+      "/analytics",
+      "/copy",
+      "/settings",
+      "/profile",
+      "/notifications",
+      "/help"
+    ],
+    "navCount": 11,
+    "componentModules": 60,
+    "pageModules": 9,
+    "pageFiles": [
+      "src/features/analytics/AnalyticsPage.tsx",
+      "src/features/builder/BuilderPage.tsx",
+      "src/features/community/CommunityPage.tsx",
+      "src/features/community/ProfilePage.tsx",
+      "src/features/copytext/CopyTextPage.tsx",
+      "src/features/library/MySkillsPage.tsx",
+      "src/features/marketplace/MarketplacePage.tsx",
+      "src/features/overview/OverviewPage.tsx",
+      "src/features/settings/SettingsPage.tsx"
+    ],
+    "sourceFiles": 132,
+    "sourceCounts": {
+      "tsx": 72,
+      "ts": 60
+    },
+    "testFiles": 32
+  },
+  "staticScan": {
+    "findings": [],
+    "checks": [
+      {
+        "check": "page-shell primitive defined",
+        "pass": true
+      },
+      {
+        "check": "page-header primitive defined",
+        "pass": true
+      },
+      {
+        "check": "glass-card primitive defined",
+        "pass": true
+      },
+      {
+        "check": "btn-ember primitive defined",
+        "pass": true
+      },
+      {
+        "check": "nav-indicator primitive defined",
+        "pass": true
+      },
+      {
+        "check": "reduced-motion block present",
+        "pass": true
+      },
+      {
+        "check": "RTL rules present",
+        "pass": true
+      },
+      {
+        "check": "glass disabled on small screens",
+        "pass": true
+      },
+      {
+        "check": "mobile breakpoint media queries",
+        "pass": true
+      },
+      {
+        "check": "desktop breakpoint media queries",
+        "pass": true
+      },
+      {
+        "check": "index.html theme-color matches dark background (#090910)",
+        "pass": true
+      },
+      {
+        "check": "manifest theme_color matches dark background (#090910)",
+        "pass": true
+      },
+      {
+        "check": "Capacitor backgroundColor matches dark background (#090910)",
+        "pass": true
+      }
+    ],
+    "breakpointUsage": {
+      "sm:": 104,
+      "lg:": 30,
+      "md:": 13,
+      "xl:": 8
+    },
+    "cssMediaQueries": [
+      "prefers-reduced-motion: reduce",
+      "min-width: 640px",
+      "min-width: 1024px",
+      "min-width: 768px",
+      "max-width: 767px",
+      "pointer: coarse",
+      "prefers-reduced-motion: no-preference"
+    ],
+    "filesScanned": 133
+  },
+  "crawl": {
+    "exitCode": 0,
+    "durationMs": 43856,
+    "routes": 16,
+    "profiles": 3,
+    "renderPasses": 48,
+    "testsPassed": 30,
+    "testsFailed": 0,
+    "findings": [],
+    "failedTestOutput": ""
+  },
+  "live": {
+    "build": null,
+    "server": {
+      "port": 4525,
+      "started": true,
+      "base": "/SKILLFORGE-PRO/",
+      "output": "➜  Local:   http://127.0.0.1:4525/SKILLFORGE-PRO/"
+    },
+    "probes": [
+      {
+        "url": "/SKILLFORGE-PRO/",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "/SKILLFORGE-PRO/marketplace",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "/SKILLFORGE-PRO/my-skills",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "/SKILLFORGE-PRO/builder",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "/SKILLFORGE-PRO/community",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "/SKILLFORGE-PRO/community/layla",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "/SKILLFORGE-PRO/community/ghost",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "/SKILLFORGE-PRO/profile",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "/SKILLFORGE-PRO/analytics",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "/SKILLFORGE-PRO/copy",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "/SKILLFORGE-PRO/settings",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "/SKILLFORGE-PRO/notifications",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "/SKILLFORGE-PRO/help",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "/SKILLFORGE-PRO/dashboard",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "/SKILLFORGE-PRO/this-route-does-not-exist",
+        "status": 200,
+        "ok": true
+      }
+    ],
+    "assets": [
+      {
+        "asset": "/SKILLFORGE-PRO/favicon.svg",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "asset": "/SKILLFORGE-PRO/favicon-32.png",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "asset": "/SKILLFORGE-PRO/apple-touch-icon.png",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "asset": "/SKILLFORGE-PRO/site.webmanifest",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "asset": "/SKILLFORGE-PRO/assets/index-pqT4bMJG.js",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "asset": "/SKILLFORGE-PRO/assets/react-DuDmV8eO.js",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "asset": "/SKILLFORGE-PRO/assets/index-DrsPTz8N.css",
+        "status": 200,
+        "ok": true
+      }
+    ]
+  },
+  "summary": {
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "routesTested": 16,
+    "renderPasses": 48,
+    "profiles": 3,
+    "buildExitCode": null,
+    "crawlExitCode": 0,
+    "staticChecks": "13/13",
+    "liveProbes": "15/15",
+    "liveAssets": "7/7",
+    "browserAvailable": false
+  },
+  "finishedAt": "2026-12-14T14:32:40.960Z"
+}

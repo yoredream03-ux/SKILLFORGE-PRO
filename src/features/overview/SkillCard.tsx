@@ -64,7 +64,7 @@ export function SkillCard({
   return (
     <article
       data-testid="skill-card"
-      className="group/card motion-lift-lg relative flex flex-col rounded-card border border-border-subtle bg-surface p-4 shadow-card hover:border-border hover:shadow-card-hover active:scale-[0.995]"
+      className="group/card glass-card glass-card-hover relative flex flex-col p-4 active:scale-[0.995]"
     >
       <span aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden rounded-card">
         <span

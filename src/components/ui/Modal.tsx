@@ -98,7 +98,7 @@ export function Modal({
   if (!open) return null
 
   return createPortal(
-    <div className="fixed inset-0 z-[80] flex items-end justify-center sm:items-center sm:p-6">
+    <div className="fixed inset-0 z-[80] flex items-end justify-center p-3 sm:items-center sm:p-6">
       <button
         type="button"
         tabIndex={-1}
@@ -114,7 +114,7 @@ export function Modal({
         aria-describedby={description ? descriptionId : undefined}
         tabIndex={-1}
         className={cn(
-          'relative flex max-h-[calc(100dvh-0.75rem)] w-full animate-scale-in flex-col rounded-t-card border border-border-subtle bg-surface-raised shadow-card-hover',
+          'glass-card relative flex max-h-[calc(100dvh-1.5rem)] w-full animate-scale-in flex-col shadow-card-hover',
           'sm:max-h-[calc(100dvh-3rem)] sm:rounded-card',
           sizes[size],
         )}

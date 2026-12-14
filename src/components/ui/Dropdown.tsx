@@ -66,7 +66,7 @@ export function Dropdown({ label, trigger, items, align = 'end', className }: Dr
         aria-expanded={open}
         aria-controls={panelId}
         onClick={() => setOpen((value) => !value)}
-        className="inline-flex items-center gap-2 rounded-full border border-border-subtle bg-surface p-1 pe-2 text-sm font-semibold transition-colors hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+        className="inline-flex items-center gap-2 rounded-full border border-[color:var(--glass-border)] bg-surface/60 p-1 pe-2 text-sm font-semibold backdrop-blur-sm transition-colors hover:border-primary/40 hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
       >
         {trigger}
       </button>
@@ -75,7 +75,7 @@ export function Dropdown({ label, trigger, items, align = 'end', className }: Dr
         <div
           id={panelId}
           className={cn(
-            'absolute top-[calc(100%+0.5rem)] z-50 w-56 animate-scale-in rounded-xl border border-border-subtle bg-surface-raised p-1.5 shadow-card-hover',
+            'absolute top-[calc(100%+0.5rem)] z-50 w-56 animate-scale-in rounded-xl border border-[color:var(--glass-border)] bg-surface-raised/95 p-1.5 shadow-card-hover backdrop-blur-xl',
             align === 'end' ? 'end-0 origin-top' : 'start-0 origin-top',
           )}
         >

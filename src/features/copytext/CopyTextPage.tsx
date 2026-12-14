@@ -101,15 +101,15 @@ export function CopyTextPage() {
   }
 
   return (
-    <div className="mx-auto flex w-full max-w-4xl flex-col gap-6 px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
-      <header className="flex flex-col gap-3">
-        <p className="text-[10px] font-bold tracking-[0.2em] text-muted uppercase">
+    <div className="page-shell max-w-4xl">
+      <header className="page-header">
+        <p className="page-eyebrow">
           {t('copy.eyebrow')}
         </p>
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div className="min-w-0">
-            <h1 className="text-2xl font-black tracking-tight sm:text-3xl">{t('copy.title')}</h1>
-            <p className="mt-1 max-w-2xl text-sm text-muted">{t('copy.subtitle')}</p>
+            <h1 className="page-title">{t('copy.title')}</h1>
+            <p className="page-lead">{t('copy.subtitle')}</p>
           </div>
           <div className="flex flex-wrap items-center gap-1.5">
             <Badge tone="primary" withDot>

@@ -57,7 +57,7 @@ export function Tabs({ items, value, onChange, label, children, className }: Tab
       <div
         role="tablist"
         aria-label={label}
-        className="inline-flex w-full max-w-full gap-1 overflow-x-auto rounded-full border border-border-subtle bg-surface-muted p-1"
+        className="inline-flex w-full max-w-full gap-1 overflow-x-auto rounded-full border border-[color:var(--glass-border)] bg-surface/50 p-1 backdrop-blur-sm"
       >
         {items.map((item, index) => {
           const selected = item.id === active?.id
@@ -78,7 +78,9 @@ export function Tabs({ items, value, onChange, label, children, className }: Tab
               className={cn(
                 'rounded-full px-3.5 py-1.5 text-sm font-semibold whitespace-nowrap transition-colors',
                 'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring',
-                selected ? 'bg-surface text-foreground shadow-card' : 'text-muted hover:text-foreground',
+                selected
+                  ? 'bg-surface text-foreground shadow-card ring-1 ring-primary/25'
+                  : 'text-muted hover:text-foreground',
               )}
             >
               {item.label}

@@ -29,7 +29,7 @@ export function EmptyState({
         className,
       )}
     >
-      <span className="grid size-12 place-items-center rounded-2xl bg-surface text-muted">
+      <span className="grid size-12 place-items-center rounded-2xl bg-primary/10 text-primary ring-1 ring-primary/20">
         <Icon className="size-6" aria-hidden="true" />
       </span>
       <Heading className="text-base font-bold text-foreground">{title}</Heading>

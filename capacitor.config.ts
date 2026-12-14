@@ -10,7 +10,7 @@ const config: CapacitorConfig = {
   appId: 'com.skillforge.os',
   appName: 'SkillForge OS',
   webDir: 'dist',
-  backgroundColor: '#0b1020',
+  backgroundColor: '#090910',
   android: {
     allowMixedContent: false,
   },

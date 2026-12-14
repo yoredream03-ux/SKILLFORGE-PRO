@@ -1,0 +1,299 @@
+{
+  "agent": "skillforge-apk-qa-agent",
+  "generatedAt": "2026-12-14T14:33:14.452Z",
+  "apk": "android/app/build/outputs/apk/debug/app-debug.apk",
+  "facts": {
+    "signature": {
+      "verified": true,
+      "scheme": "v1",
+      "cert": "C=US, O=Android, CN=Android Debug"
+    },
+    "package": "com.skillforge.os",
+    "versionName": "1.0",
+    "versionCode": "1",
+    "minSdk": "24",
+    "targetSdk": "36",
+    "label": "SkillForge OS",
+    "permissions": [
+      "android.permission.INTERNET",
+      "com.skillforge.os.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "sizeBytes": 4930555,
+    "sha256": "9ee0a12b6a24614a85ab5c9c9980fd014477963bf0299e3d8eeecf22325b8df7",
+    "bundle": {
+      "compared": 14,
+      "identical": 14,
+      "missing": [],
+      "mismatches": []
+    },
+    "capacitor": {
+      "appId": "com.skillforge.os",
+      "appName": "SkillForge OS",
+      "webDir": "dist",
+      "backgroundColor": "#090910",
+      "android": {
+        "allowMixedContent": false
+      },
+      "server": {
+        "androidScheme": "https"
+      }
+    },
+    "themeHex": "#090910",
+    "cssFile": "assets/public/assets/index-DrsPTz8N.css",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "launcherIcons": 20,
+    "sync": {
+      "compared": 14,
+      "diffs": []
+    },
+    "adaptiveIconBackground": "#090910",
+    "splash": {
+      "files": 11,
+      "stale": 0,
+      "sample": "#090910"
+    },
+    "signatureSchemes": [
+      "v2"
+    ],
+    "device": {
+      "sdk": 33,
+      "abi": "arm64-v8a",
+      "uid": "10202"
+    },
+    "install": {
+      "verifiedOnDevice": false,
+      "adbPresent": false,
+      "pmPermitted": false,
+      "deviceUid": "10202",
+      "environmentCanInstall": false,
+      "classification": "device-restriction",
+      "configBlockers": [],
+      "evidence": "java.lang.SecurityException: You either need MANAGE_USERS or CREATE_USERS permission to: query users"
+    }
+  },
+  "checks": [
+    {
+      "name": "APK archive integrity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "APK signature verifies",
+      "pass": true,
+      "detail": "C=US, O=Android, CN=Android Debug"
+    },
+    {
+      "name": "APK is zipaligned (4-byte)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "package id is com.skillforge.os",
+      "pass": true,
+      "detail": "com.skillforge.os"
+    },
+    {
+      "name": "app label is SkillForge OS",
+      "pass": true,
+      "detail": "SkillForge OS"
+    },
+    {
+      "name": "minSdk <= 26 (broad device support)",
+      "pass": true,
+      "detail": "minSdk 24"
+    },
+    {
+      "name": "targetSdk is declared",
+      "pass": true,
+      "detail": "targetSdk 36"
+    },
+    {
+      "name": "no unexpected runtime permissions",
+      "pass": true,
+      "detail": "only INTERNET + generated receiver permission"
+    },
+    {
+      "name": "INTERNET permission present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "APK smaller than 50 MB",
+      "pass": true,
+      "detail": "4.70 MB"
+    },
+    {
+      "name": "packaged web bundle is byte-identical to dist",
+      "pass": true,
+      "detail": "14/14 identical"
+    },
+    {
+      "name": "every asset referenced by packaged index.html exists",
+      "pass": true,
+      "detail": "7 references resolve"
+    },
+    {
+      "name": "Capacitor appId matches package",
+      "pass": true,
+      "detail": "com.skillforge.os"
+    },
+    {
+      "name": "Capacitor webDir is dist",
+      "pass": true,
+      "detail": "dist"
+    },
+    {
+      "name": "Capacitor uses https scheme",
+      "pass": true,
+      "detail": "https"
+    },
+    {
+      "name": "Capacitor blocks mixed content",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "native background matches web dark theme",
+      "pass": true,
+      "detail": "apk #090910 vs web #090910"
+    },
+    {
+      "name": "status/navigation bars match web dark theme",
+      "pass": true,
+      "detail": "#090910, #090910"
+    },
+    {
+      "name": "redesign obsidian background token",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "redesign ember primary token",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "glass-card primitive compiled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "page-shell primitive compiled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ember button primitive compiled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no Vite dev client or HMR endpoint in bundle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no source maps shipped",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no sourceMappingURL directive",
+      "pass": true,
+      "detail": "bundle has no source map pointer"
+    },
+    {
+      "name": "all app routes present in packaged bundle",
+      "pass": true,
+      "detail": "8 routes found"
+    },
+    {
+      "name": "viewport declares device-width",
+      "pass": true,
+      "detail": "width=device-width, initial-scale=1.0"
+    },
+    {
+      "name": "system-bar inset handling is safe",
+      "pass": true,
+      "detail": "no viewport-fit=cover → Capacitor pads the WebView natively"
+    },
+    {
+      "name": "adaptive + legacy launcher icons packaged",
+      "pass": true,
+      "detail": "20 icon files"
+    },
+    {
+      "name": "cap sync output matches the web build (no stale native assets)",
+      "pass": true,
+      "detail": "14 files in sync"
+    },
+    {
+      "name": "index.html references exactly one JS entry",
+      "pass": true,
+      "detail": "index-B83LUFMP.js"
+    },
+    {
+      "name": "index.html references exactly one CSS entry",
+      "pass": true,
+      "detail": "index-DrsPTz8N.css"
+    },
+    {
+      "name": "no stale JS chunks shipped",
+      "pass": true,
+      "detail": "2 chunk(s): index-B83LUFMP.js, react-DuDmV8eO.js"
+    },
+    {
+      "name": "production bundle (no dev env references)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "production bundle is minified",
+      "pass": true,
+      "detail": "longest line 150108 chars"
+    },
+    {
+      "name": "no React development build in bundle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "adaptive icon background matches web dark theme",
+      "pass": true,
+      "detail": "apk #090910 vs web #090910"
+    },
+    {
+      "name": "splash artwork uses the current palette",
+      "pass": true,
+      "detail": "11 splash PNGs current"
+    },
+    {
+      "name": "universal APK (no ABI-filtered native libs)",
+      "pass": true,
+      "detail": "0 .so files"
+    },
+    {
+      "name": "signature scheme accepted by minSdk 24+",
+      "pass": true,
+      "detail": "v2"
+    },
+    {
+      "name": "minSdk supported by this device",
+      "pass": true,
+      "detail": "minSdk 24 <= device API 33"
+    },
+    {
+      "name": "APK versionName matches build.gradle",
+      "pass": true,
+      "detail": "1.0 vs 1.0"
+    }
+  ],
+  "findings": [],
+  "summary": {
+    "checks": 43,
+    "passed": 43,
+    "failed": 0,
+    "high": 0,
+    "medium": 0
+  }
+}

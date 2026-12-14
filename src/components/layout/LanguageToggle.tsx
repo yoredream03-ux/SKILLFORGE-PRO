@@ -12,8 +12,8 @@ export function LanguageToggle({ className }: { className?: string }) {
       type="button"
       onClick={toggleLocale}
       className={cn(
-        'inline-flex h-9 items-center gap-1.5 rounded-full border border-border-subtle bg-surface px-2.5 sm:h-10 sm:px-3',
-        'text-sm font-semibold text-foreground transition-colors hover:bg-surface-muted',
+        'inline-flex h-9 items-center gap-1.5 rounded-full border border-[color:var(--glass-border)] bg-surface/60 px-2.5 backdrop-blur-sm sm:h-10 sm:px-3',
+        'text-sm font-semibold text-foreground transition-colors hover:border-primary/40 hover:bg-surface-muted',
         'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring',
         className,
       )}

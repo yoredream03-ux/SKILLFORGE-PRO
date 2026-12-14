@@ -35,8 +35,8 @@ export function Textarea({
         aria-invalid={error ? true : undefined}
         aria-describedby={describedBy}
         className={cn(
-          'w-full resize-y rounded-xl border bg-surface px-3 py-2 text-sm text-foreground placeholder:text-muted',
-          'transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring',
+          'w-full resize-y rounded-xl border bg-surface-raised/60 px-3 py-2 text-sm text-foreground placeholder:text-muted/70',
+          'transition-colors hover:border-primary/35 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring',
           error ? 'border-danger' : 'border-border-subtle',
           className,
         )}

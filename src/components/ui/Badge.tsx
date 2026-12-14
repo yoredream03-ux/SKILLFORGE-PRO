@@ -4,11 +4,11 @@ import { cn } from '@/lib/utils'
 export type BadgeTone = 'neutral' | 'primary' | 'success' | 'warning' | 'danger'
 
 const toneStyles: Record<BadgeTone, string> = {
-  neutral: 'bg-surface-muted text-muted',
-  primary: 'bg-primary/12 text-primary',
-  success: 'bg-success/12 text-success',
-  warning: 'bg-amber-500/12 text-amber-700 dark:text-amber-400',
-  danger: 'bg-danger/12 text-danger',
+  neutral: 'bg-surface-raised/70 text-muted ring-1 ring-[color:var(--glass-border)]',
+  primary: 'bg-primary/12 text-primary ring-1 ring-primary/25',
+  success: 'bg-success/12 text-success ring-1 ring-success/25',
+  warning: 'bg-amber-500/12 text-amber-700 ring-1 ring-amber-500/25 dark:text-amber-400',
+  danger: 'bg-danger/12 text-danger ring-1 ring-danger/25',
 }
 
 export interface BadgeProps extends ComponentProps<'span'> {

@@ -41,8 +41,8 @@ export function Select({
           aria-invalid={error ? true : undefined}
           aria-describedby={error ? errorId : hint ? hintId : undefined}
           className={cn(
-            'h-10 w-full appearance-none rounded-xl border bg-surface ps-3 pe-9 text-sm text-foreground',
-            'transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring',
+            'h-10 w-full appearance-none rounded-xl border bg-surface-raised/60 ps-3 pe-9 text-sm text-foreground',
+            'transition-colors hover:border-primary/35 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring',
             error ? 'border-danger' : 'border-border-subtle',
             className,
           )}

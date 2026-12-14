@@ -13,10 +13,9 @@ const baseStyles =
   'disabled:pointer-events-none disabled:opacity-60 active:scale-[0.98]'
 
 const variantStyles: Record<ButtonVariant, string> = {
-  primary:
-    'motion-lift bg-primary text-primary-foreground shadow-card hover:bg-primary-hover hover:shadow-card-hover',
+  primary: 'motion-lift btn-ember shadow-card hover:shadow-card-hover',
   secondary:
-    'motion-lift border border-border-subtle bg-surface text-foreground hover:bg-surface-muted',
+    'motion-lift border border-border-subtle bg-surface/80 text-foreground backdrop-blur-sm hover:border-primary/45 hover:bg-surface-muted',
   ghost: 'text-muted hover:bg-surface-muted hover:text-foreground',
   danger:
     'motion-lift bg-danger text-danger-foreground shadow-card hover:brightness-110 hover:shadow-card-hover',

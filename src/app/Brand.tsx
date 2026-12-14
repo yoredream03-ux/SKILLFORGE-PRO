@@ -18,9 +18,9 @@ export function Brand({ collapsed = false, onNavigate }: BrandProps) {
       aria-label={`${appEnv.name} — home`}
       className="group flex min-w-0 items-center gap-2.5 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
     >
-      <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-primary via-secondary to-accent shadow-card">
+      <span className="brand-mark grid size-9 shrink-0 place-items-center rounded-xl ring-1 ring-white/20">
         <Sparkles
-          className="motion-tilt-brand size-5 text-white"
+          className="motion-tilt-brand size-5"
           aria-hidden="true"
         />
       </span>

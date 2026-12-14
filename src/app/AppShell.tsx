@@ -109,7 +109,7 @@ export function AppShell() {
         inert={mobileOpen || undefined}
         className={cn(
           'flex min-h-dvh flex-col transition-[padding] duration-300',
-          collapsed ? 'lg:ps-20' : 'lg:ps-72',
+          collapsed ? 'lg:ps-[6.75rem]' : 'lg:ps-[19.75rem]',
         )}
       >
         <Topbar onOpenMobile={() => setMobileOpen(true)} />
@@ -135,7 +135,7 @@ export function AppShell() {
             role="dialog"
             aria-modal="true"
             aria-label={t('nav.sidebarLabel')}
-            className="drawer-panel absolute inset-y-0 start-0 w-72 shadow-card-hover"
+            className="drawer-panel absolute inset-y-0 start-0 w-72"
           >
             <Sidebar
               mobile
